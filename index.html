@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Theme Toggle Button -->
+<button id="themeToggle">🌙</button>
+
+<!-- Page 1: Enter Name -->
+<div id="page1" class="container page">
+    <h1>Neon Quiz Application</h1>
+    <div class="login-box">
+        <h2>Enter Your Name</h2>
+        <input type="text" id="username" placeholder="Your Name">
+        <button id="loginBtn">Start Quiz</button>
+    </div>
+</div>
+
+<!-- Page 2: Quiz -->
+<div id="page2" class="container page hide">
+    <div id="quiz-box">
+        <div id="progressBarContainer">
+            <div id="progressBar"></div>
+        </div>
+        <p id="progress"></p>
+        <p id="timer"></p>
+
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+        <button id="nextBtn">Next</button>
+    </div>
+</div>
+
+<!-- Page 3: Result -->
+<div id="page3" class="container page hide">
+    <h2>Your Score: <span id="score"></span></h2>
+    <h3>Leaderboard 🏆</h3>
+    <ul id="leaderboardList"></ul>
+    <div class="api-box">
+        <h2>Random Joke 😂</h2>
+        <p id="joke">Click to load joke</p>
+        <button id="jokeBtn">Get Joke</button>
+    </div>
+    <button id="restart">Restart</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
